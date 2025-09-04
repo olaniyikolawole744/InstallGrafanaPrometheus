@@ -1,0 +1,6 @@
+---
+- name: testrun roles
+- hosts: server
+- become: yes
+- roles:
+  - myrole

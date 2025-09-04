@@ -1,0 +1,5 @@
+- name: Deploy app configuration
+  ansible.builtin.template:
+    src: myname.txt.j2
+    dest: /home/ubuntu/myname.txt
+    mode: '0644'
